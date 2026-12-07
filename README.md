@@ -11,7 +11,7 @@ I build data projects end to end: cleaning raw data, modeling, testing results a
 **[Autonomous driving: steering angle prediction](https://github.com/aliulas-cavusoglu/autonomous-driving-steering-prediction)** · PyTorch, computer vision
 - Trained CNNs on 64k car-camera frames (center, left and right cameras) on GPU with mixed precision; benchmarked PilotNet against ResNet18 transfer learning.
 - Ran 10 controlled experiments (head design, partial fine-tuning, hyperparameter sweep, test-time augmentation, ensembling). Best model: test RMSE 0.255 vs. 0.289 for the baseline.
-- Diagnosed why validation gains did not carry over to test: the camera-sampling strategy, and under-steering on sharp turns.
+- Diagnosed why validation gains did not carry over to test (camera-sampling strategy, right-biased test predictions) and quantified under-steering on sharp turns.
 
 **[Perceived employability of senior executives](https://github.com/aliulas-cavusoglu/senior-executive-employability)** · Python, statistical modeling
 - Cleaned and analyzed survey data from 457 senior executives in France across 12 employability dimensions.
@@ -24,6 +24,6 @@ I build data projects end to end: cleaning raw data, modeling, testing results a
 
 ### Skills
 
-- **Programming & data:** Python (pandas, NumPy, Matplotlib), SQL (PostgreSQL: window functions, CTEs, views)
-- **Machine learning:** PyTorch, torchvision, CNNs, transfer learning, linear and logistic regression, model evaluation against baselines
+- **Programming & data:** Python (pandas, NumPy, Matplotlib, seaborn), SQL (PostgreSQL: window functions, CTEs, views)
+- **Machine learning & statistics:** PyTorch, torchvision, scikit-learn, statsmodels, SciPy · CNNs, transfer learning, linear and logistic regression, model evaluation against baselines
 - **Tools:** Jupyter, Git & GitHub, Kaggle (GPU), pgAdmin
